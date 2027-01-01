@@ -1,2 +1,5 @@
-# gh-achievements
-Achievement playground
+# GH Achievements
+
+Playground repo.
+
+- note: quickdraw, yolo, pull shark, pair extraordinaire
